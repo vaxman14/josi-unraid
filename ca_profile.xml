@@ -1,0 +1,12 @@
+<CommunityApplications>
+  <Profile>
+    Josi is a self-hosted AI executive assistant for a household or a team. This repository holds the Unraid templates for Josi:
+
+    * **Josi** - the all-in-one container: Josi plus Ollama and Josi's own language model (needs about 25 GB of disk and 16 GB of memory; uses an NVIDIA, AMD or Intel graphics card when there is one).
+    * **Josi-Server** - only the Josi server (about 5 GB): you choose your own model server or provider in Josi's setup.
+
+    Both images are hosted on Amazon ECR Public. Josi is beta software: see https://heyjosi.com. Support: open an issue in this repository.
+  </Profile>
+  <Icon>https://raw.githubusercontent.com/vaxman14/josi-unraid/main/icon.png</Icon>
+  <WebPage>https://heyjosi.com</WebPage>
+</CommunityApplications>
