@@ -23,8 +23,8 @@
   <Beta>true</Beta>
   <MinVer>7.0</MinVer>
   <License>AGPL-3.0</License>
-  <Screenshot>https://betahelp.heyjosi.com/linux/img/use-05-chat-answer.jpg</Screenshot>
-  <Screenshot>https://betahelp.heyjosi.com/linux/img/admin-backups.jpg</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/vaxman14/josi-unraid/main/images/shared-use-05-chat-answer-screenshot.jpg</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/vaxman14/josi-unraid/main/images/shared-admin-backups-screenshot.jpg</Screenshot>
   <Config Name="WebUI port" Target="8080" Default="8080" Mode="tcp" Description="The port you open Josi on. If you change it, change 'Port people use' below to the same number." Type="Port" Display="always" Required="true" Mask="false">8080</Config>
   <Config Name="Josi data" Target="/var/lib/josi" Default="/mnt/user/appdata/josi-server/data" Mode="rw" Description="Josi's database and settings." Type="Path" Display="always" Required="true" Mask="false">/mnt/user/appdata/josi-server/data</Config>
   <Config Name="Josi PC control" Target="/var/lib/josi-pc" Default="/mnt/user/appdata/josi-server/pc" Mode="rw" Description="Josi's own browser and computer identity." Type="Path" Display="advanced" Required="true" Mask="false">/mnt/user/appdata/josi-server/pc</Config>
